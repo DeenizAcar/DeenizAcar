@@ -12,7 +12,7 @@ I design how games feel, and build small things people can play. Aiming for non-
 | [Debate a Stranger](https://debate.debateastranger.workers.dev) | Two strangers, opposite sides, two minutes. |
 | [Between two words](https://deenizacar.github.io/between-two-words/) | Scroll through a language model that runs in your browser. |
 
-**In a team:** [Hex and Vex](https://github.com/CasseiaTheCook/HexAndVex/commits/main/?author=DeenizAcar) (135 of 403 commits), [Carpenter](https://denzirhine.itch.io/carpenterr) (112 of 535), [Trail Blaze](https://github.com/metehanCekci/TrailBlaze) (Global Game Jam 2026)
+**Was in a team:** [Hex and Vex](https://github.com/CasseiaTheCook/HexAndVex/commits/main/?author=DeenizAcar) (135 of 403 commits), [Carpenter](https://denzirhine.itch.io/carpenterr) (112 of 535), [Trail Blaze](https://github.com/metehanCekci/TrailBlaze) (Global Game Jam 2026)
 
 **In development:** HairyHarry, Rotgame, Project Time
 
