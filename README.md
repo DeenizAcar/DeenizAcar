@@ -6,7 +6,7 @@ I design how games feel, and build small things people can play. Aiming for non-
 
 | | |
 |---|---|
-| [Maskot](https://github.com/DeenizAcar/Maskot) | A creature on your taskbar that carries files to a friend's screen. |
+| [Mascot](https://github.com/DeenizAcar/Mascot) | A creature on your taskbar that carries files to a friend's screen. |
 | [DencoreX](https://dencorex.com) | The DencoreX Software website. |
 | [HouseNerd](https://emirhan-ozz.github.io/HouseNerd/) | A portal of browser games. Made with Emirhan. |
 | [EncoristDers](https://emirhan-ozz.github.io/EncoristDers/) | Study sites for our university exams. Made with Emirhan. |
